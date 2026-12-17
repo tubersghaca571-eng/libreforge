@@ -1,14 +1,16 @@
+
 group = "com.willfp"
 version = rootProject.version
+
+dependencies {
+    compileOnly("com.willfp:eco:${findProperty("eco-version")}")
+    implementation(project(":core:common"))
+}
 
 subprojects {
     dependencies {
         compileOnly("com.willfp:eco:${findProperty("eco-version")}")
     }
-}
-
-dependencies {
-    implementation(project(":core:common"))
 }
 
 tasks {
