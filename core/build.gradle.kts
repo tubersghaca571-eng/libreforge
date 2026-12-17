@@ -3,13 +3,13 @@ group = "com.willfp"
 version = rootProject.version
 
 dependencies {
-    compileOnly(files(rootProject.file("libs/eco-2026.50-modrinth.jar")))
+    compileOnly(files(rootProject.file("lib/eco-2026.50-modrinth.jar")))
     implementation(project(":core:common"))
 }
 
 subprojects {
     dependencies {
-        compileOnly(files(rootProject.file("libs/eco-2026.50-modrinth.jar")))
+        compileOnly(files(rootProject.file("lib/eco-2026.50-modrinth.jar")))
     }
 }
 
